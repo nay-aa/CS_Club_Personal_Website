@@ -1,0 +1,64 @@
+*{
+    --background-color: antiquewhite;
+}
+
+body{
+    background-color: var(--background-color);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    height: 100vh;
+}
+
+.left-side {
+    padding: 0;
+    text-align: center;
+}
+
+.right-side {
+    padding: 0;
+}
+
+nav{
+    padding-top: 80px;
+    display: grid;
+    position: fixed;
+}
+nav h1{
+    margin-bottom: 150px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+nav a{
+    margin-bottom: 20%;
+    text-decoration: none;
+    color: black;
+    
+}
+
+nav a:hover{
+    border: 5px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.social{
+    padding-left: 15%;
+    display: flex;
+    gap: 60px;
+}
+
+.social a img{
+    max-width: 25px;
+    max-height: 25px;
+}
+.social a:hover{
+    padding: 10px;
+    background-color: var(--background-color);
+    border: 0px;
+}
